@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordFirst — Put God's Word First Before You Scroll</title>
+  <meta name="description" content="WordFirst blocks distracting apps each morning until you swipe through Scripture. Read the Bible free, reclaim hours of screen time, and build a daily quiet time habit." />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --ink: #1F1A17;
+      --muted: #6B5E53;
+      --amber: #C68B3C;
+      --olive: #3E7B5B;
+      --border: rgba(44, 36, 27, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .container { max-width: 840px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 56px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; text-decoration: none; color: var(--ink); }
+    .brand-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--amber); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 15px; font-weight: 500; }
+    nav a:hover { color: var(--ink); }
+    .hero { text-align: center; padding: 36px 0 48px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(198, 139, 60, 0.14); color: var(--amber);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: Georgia, "New York", serif;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .lead { font-size: 18px; color: var(--muted); max-width: 600px; margin: 0 auto 32px; }
+    .cta {
+      display: inline-block; padding: 15px 30px; border-radius: 14px;
+      background: var(--amber); color: #fff; text-decoration: none;
+      font-weight: 600; font-size: 16px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 48px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 24px;
+    }
+    .card h3 { font-family: Georgia, serif; font-size: 19px; margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+    footer {
+      margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 13.5px; color: var(--muted);
+    }
+    footer a { color: var(--muted); text-decoration: none; margin-right: 18px; }
+    footer a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html"><span class="brand-dot"></span>WordFirst</a>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="pill">Bible Scroll &amp; Focus Lock for iOS</span>
+      <h1>Put God’s Word First.<br />Before You Scroll.</h1>
+      <p class="lead">
+        WordFirst gently blocks distracting apps each morning via Apple Screen Time until you swipe through Scripture. Read the full 66-book Bible free—no tricks, no hidden paywalls.
+      </p>
+      <a class="cta" href="./support.html">Get Support &amp; Updates</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Read Before You Scroll</h3>
+        <p>Lock social media apps and websites every morning until you finish your daily Bible reading goal.</p>
+      </div>
+      <div class="card">
+        <h3>Swipeable Bible Feed</h3>
+        <p>Replace mindless doomscrolling with a calm, full-screen verse-by-verse Scripture feed and 4-way deep study.</p>
+      </div>
+      <div class="card">
+        <h3>Private &amp; Transparent</h3>
+        <p>Your Screen Time and reading history never leave your iPhone. Zero tracking, zero uninstall lockouts.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 TimeKeep • WordFirst</div>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

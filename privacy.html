@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — WordFirst</title>
+  <style>
+    :root {
+      --bg: #FAF7F2; --surface: #FFFFFF; --ink: #1F1A17;
+      --muted: #6B5E53; --amber: #C68B3C; --border: rgba(44, 36, 27, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.7;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+    a { color: var(--amber); text-decoration: none; }
+    .brand { font-weight: 700; font-size: 19px; color: var(--ink); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 22px; padding: 32px;
+    }
+    h1 { font-family: Georgia, serif; font-size: 32px; margin-bottom: 8px; }
+    .updated { font-size: 13.5px; color: var(--muted); margin-bottom: 28px; }
+    h2 { font-family: Georgia, serif; font-size: 20px; margin: 26px 0 10px; }
+    p, li { font-size: 15px; color: #362E28; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">← WordFirst</a>
+      <a href="./support.html">Support</a>
+    </header>
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 10, 2026 • Developer: TimeKeep</p>
+
+      <p>WordFirst (“we”, “our”, or “the App”) is built with privacy as a core principle. We do not sell your data, track you across apps, or upload your Screen Time activity to external servers.</p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li><strong>No Screen Time Telemetry:</strong> Your selected blocked apps, websites, and Apple Screen Time tokens (<code>FamilyControls</code>, <code>ManagedSettings</code>, <code>DeviceActivity</code>) are processed strictly on your device using Apple’s privacy-preserving frameworks. We never see which apps you use or block.</li>
+        <li><strong>No Cross-App Tracking:</strong> WordFirst does not use advertising SDKs, third-party analytics trackers, or IDFA tracking (<code>NSPrivacyTracking = false</code>).</li>
+        <li><strong>No Account Required:</strong> You can read Scripture and use WordFirst without creating an account or submitting personal information.</li>
+      </ul>
+
+      <h2>2. On-Device Data Storage</h2>
+      <p>Your reading progress, daily streaks, saved verses, personal reflection notes, and app-blocking schedules are stored locally on your iPhone inside the App Group container (<code>group.com.timekeep.wordfirst</code>) so that WordFirst’s Home Screen Widgets and Screen Time Extensions can function seamlessly.</p>
+
+      <h2>3. Subscriptions &amp; Purchases</h2>
+      <p>Optional WordFirst Pro subscriptions and lifetime purchases are processed exclusively by Apple via StoreKit. We do not receive or store your credit card or Apple ID billing details.</p>
+
+      <h2>4. Local Notifications</h2>
+      <p>If you opt in to daily quiet-time reminders or the 48-hour free trial reminder, notifications are scheduled locally on your device via iOS <code>UNUserNotificationCenter</code>. You can disable them anytime in iOS Settings.</p>
+
+      <h2>5. Children’s Privacy</h2>
+      <p>WordFirst is rated 4+ and does not knowingly collect any personal information from children or adults.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:support@timekeep.app">support@timekeep.app</a>.</p>
+    </main>
+  </div>
+</body>
+</html>
