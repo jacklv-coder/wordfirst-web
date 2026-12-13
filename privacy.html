@@ -37,19 +37,21 @@
     </header>
     <main class="card">
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: December 10, 2026 • Developer: TimeKeep</p>
+      <p class="updated">Effective December 13, 2026 · TimeKeep</p>
 
       <p>WordFirst (“we”, “our”, or “the App”) is built with privacy as a core principle. We do not sell your data, track you across apps, or upload your Screen Time activity to external servers.</p>
 
-      <h2>1. Data We Do Not Collect</h2>
+      <h2>1. Screen Time and Tracking</h2>
       <ul>
-        <li><strong>No Screen Time Telemetry:</strong> Your selected blocked apps, websites, and Apple Screen Time tokens (<code>FamilyControls</code>, <code>ManagedSettings</code>, <code>DeviceActivity</code>) are processed strictly on your device using Apple’s privacy-preserving frameworks. We never see which apps you use or block.</li>
-        <li><strong>No Cross-App Tracking:</strong> WordFirst does not use advertising SDKs, third-party analytics trackers, or IDFA tracking (<code>NSPrivacyTracking = false</code>).</li>
-        <li><strong>No Account Required:</strong> You can read Scripture and use WordFirst without creating an account or submitting personal information.</li>
+        <li>WordFirst uses Apple’s Screen Time frameworks on your iPhone. Your selections of apps and websites to block and the tokens Apple assigns to them stay on your device.</li>
+        <li>WordFirst does not use advertising or third-party analytics SDKs or access your advertising identifier.</li>
+        <li>You can read Scripture without creating a WordFirst account.</li>
       </ul>
 
-      <h2>2. On-Device Data Storage</h2>
-      <p>Your reading progress, daily streaks, saved verses, personal reflection notes, and app-blocking schedules are stored locally on your iPhone inside the App Group container (<code>group.com.timekeep.wordfirst</code>) so that WordFirst’s Home Screen Widgets and Screen Time Extensions can function seamlessly.</p>
+      <h2>2. Reading and Listening</h2>
+      <p>WordFirst saves your progress, streaks, bookmarks, notes and blocking schedules on your iPhone. The app shares the information needed by its widgets and Screen Time extensions through local storage on the same device.</p>
+      <p>When the app starts or you refresh the recordings, it checks the audio catalog at <code>bibleaudio.timeagain.cn</code>. Playing a recording or downloading a plan can request audio files from the same service. WordFirst caches the catalog and downloaded audio on your iPhone. iOS may clear cached files when space is low.</p>
+      <p>WordFirst uses Cloudflare to deliver these files. A request includes your IP address and the requested file path, which can identify the translation, voice and Bible passage. Cloudflare processes request information for delivery and security. Its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a> explains how it handles and retains this information. The audio server does not keep routine access logs. WordFirst does not send your notes, saved reading history or Screen Time selections with these requests.</p>
 
       <h2>3. Subscriptions &amp; Purchases</h2>
       <p>Optional WordFirst Pro subscriptions and lifetime purchases are processed exclusively by Apple via StoreKit. We do not receive or store your credit card or Apple ID billing details.</p>
@@ -58,7 +60,7 @@
       <p>If you opt in to daily quiet-time reminders or the 48-hour free trial reminder, notifications are scheduled locally on your device via iOS <code>UNUserNotificationCenter</code>. You can disable them anytime in iOS Settings.</p>
 
       <h2>5. Children’s Privacy</h2>
-      <p>WordFirst is rated 4+ and does not knowingly collect any personal information from children or adults.</p>
+      <p>WordFirst does not ask children to provide personal details. If you believe a child has sent us personal information, please contact us so we can review and remove it.</p>
 
       <h2>6. Contact Us</h2>
       <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:support@timekeep.app">support@timekeep.app</a>.</p>
